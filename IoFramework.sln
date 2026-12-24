@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IoDriver", "driver\IoDriver.vcxproj", "{3C0B6A5E-7F41-4E0B-9C55-1D2A8E6F7B01}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IoApp", "app\IoApp.vcxproj", "{A81D4F27-52C9-4B1E-8E3D-6F0C9B7A2E02}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C0B6A5E-7F41-4E0B-9C55-1D2A8E6F7B01}.Debug|x64.ActiveCfg = Debug|x64
+		{3C0B6A5E-7F41-4E0B-9C55-1D2A8E6F7B01}.Debug|x64.Build.0 = Debug|x64
+		{3C0B6A5E-7F41-4E0B-9C55-1D2A8E6F7B01}.Release|x64.ActiveCfg = Release|x64
+		{3C0B6A5E-7F41-4E0B-9C55-1D2A8E6F7B01}.Release|x64.Build.0 = Release|x64
+		{A81D4F27-52C9-4B1E-8E3D-6F0C9B7A2E02}.Debug|x64.ActiveCfg = Debug|x64
+		{A81D4F27-52C9-4B1E-8E3D-6F0C9B7A2E02}.Debug|x64.Build.0 = Debug|x64
+		{A81D4F27-52C9-4B1E-8E3D-6F0C9B7A2E02}.Release|x64.ActiveCfg = Release|x64
+		{A81D4F27-52C9-4B1E-8E3D-6F0C9B7A2E02}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
